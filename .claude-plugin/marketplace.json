@@ -1,0 +1,12 @@
+{
+  "name": "saylant",
+  "owner": { "name": "SayLant Studios" },
+  "metadata": { "description": "Game development skills by SayLant Studios" },
+  "plugins": [
+    {
+      "name": "saylant-game-skills",
+      "source": "./",
+      "description": "Right and wrong calls from shipping real indie mobile games."
+    }
+  ]
+}

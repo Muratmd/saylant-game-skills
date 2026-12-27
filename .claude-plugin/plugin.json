@@ -1,0 +1,18 @@
+{
+  "name": "saylant-game-skills",
+  "description": "Right and wrong calls from shipping real indie mobile games: design, Unity performance, 2D/3D art, audio, Google Play and ads.",
+  "version": "1.0.0",
+  "author": {
+    "name": "SayLant Studios"
+  },
+  "license": "MIT",
+  "keywords": [
+    "gamedev",
+    "unity",
+    "mobile",
+    "google-play",
+    "ads",
+    "blender"
+  ],
+  "repository": "https://github.com/Muratmd/saylant-game-skills"
+}
