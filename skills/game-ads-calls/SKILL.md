@@ -28,10 +28,24 @@ Never start, raise, extend or resume spending without the owner's yes to the exa
 
 If a campaign is already running while new players leave early, pause it, fix the first match, then run a short test. Decide on the finish rate of the first match as well as cost per install.
 
+## Do the break-even sum first
+
+Do this before any budget, because a cheaper install can still lose money on every player.
+
+1. Cost per install: the campaign's own figure, or the platform's estimate if there is none yet.
+2. Revenue per new player so far: ad and purchase income from a group of new players, divided by the size of that group.
+3. Revenue per ad view: ad income divided by impressions. Cost per install divided by this gives the views one player must watch to pay back.
+4. Compare that with the views a player really watches before leaving.
+
+If the gap is large, no creative or targeting change will close it. Say so plainly, let the campaign end, and work on retention. Low sales with few active players are expected, so do not blame the shop screen yet.
+
 ## Reading results
 
 - Compare against a baseline written down at the start.
 - Change one thing at a time. We added a new video halfway through a test, which made the result harder to read.
+- **Approved does not mean shown.** A video we added to a running app campaign was approved but got no impressions, because the budget went to older assets. The test then says nothing about that video. Include it from the start or give it its own ad group, and check its impressions before judging it.
+- Remove your own devices and test accounts from player counts. They can be a large share of a small game.
+- Analytics may cover only players who gave consent. Compare it with the store console, and check uninstalls as well as installs.
 - Impressions and clicks are not success. Look at installs, first-session finish, day 1 and day 7 return, then revenue.
 - Without a measurement SDK, the ad platform may not see installs. Compare with the store console, which can lag by a day or two.
 - Small numbers are weak evidence. Say "too early" when it is.
@@ -62,7 +76,9 @@ If a campaign is already running while new players leave early, pause it, fix th
 - Turn on AI labels where platform rules require them.
 - Localise for the audience, avoid stereotypes, and have a native speaker check if possible.
 
-Organic posting is a cheap way to compare openings before paying. Links in some captions are not clickable, so also use the profile link.
+Before publishing, ask someone who has never seen the game, or a second model that can watch video, what the player does in it. Ours was unclear until we added a scene of the main action.
+
+Organic posting is a cheap way to compare openings and languages before paying. Views are not installs, so do not carry a winner straight into paid ads. Links in some captions are not clickable, so also use the profile link.
 
 ## After a test
 
